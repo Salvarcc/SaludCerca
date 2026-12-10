@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Salud Cerca — Documentos y Recetas</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="documentos">
+  <header class="app-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand-logo">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>Salud Cerca</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Navegación principal">
+        <a href="index.html" class="nav-link">Inicio</a>
+        <a href="campanas.html" class="nav-link">Campañas</a>
+        <a href="documentos.html" class="nav-link" aria-current="page">Documentos</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="index.html#perfil" class="desktop-account">Mi Cuenta</a>
+        <button type="button" id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      </div>
+    </div>
+
+    <div id="mobile-drawer" class="mobile-drawer" hidden>
+      <button type="button" id="toggle-font-btn" class="btn btn-secondary btn-full">Aumentar tamaño de letra (A+)</button>
+      <button type="button" id="reset-demo-btn" class="btn btn-ghost btn-full">Restaurar datos de prueba</button>
+    </div>
+  </header>
+
+  <!-- CONTENIDO DE DOCUMENTOS -->
+  <main id="app-content" class="main-container"></main>
+
+  <nav class="mobile-bottom-nav" aria-label="Navegación móvil">
+    <a href="index.html" class="mobile-nav-item">
+      <span aria-hidden="true">🏠</span><span>Inicio</span>
+    </a>
+    <a href="campanas.html" class="mobile-nav-item">
+      <span aria-hidden="true">🚩</span><span>Campañas</span>
+    </a>
+    <a href="documentos.html" class="mobile-nav-item" aria-current="page">
+      <span aria-hidden="true">📄</span><span>Documentos</span>
+    </a>
+    <a href="index.html#perfil" class="mobile-nav-item">
+      <span aria-hidden="true">👤</span><span>Perfil</span>
+    </a>
+  </nav>
+
+  <footer class="desktop-footer">
+    <div class="footer-inner">
+      <div><strong>Salud Cerca</strong> — Plataforma inclusiva de citas médicas y prevención.</div>
+      <div class="footer-links">
+        <a href="index.html">Citas</a>
+        <a href="campanas.html">Campañas</a>
+        <a href="documentos.html">Documentos</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="app-modal" class="modal-backdrop" hidden role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2 id="modal-title" class="modal-title">Detalle</h2>
+        <button type="button" id="modal-close-btn" class="modal-close">&times;</button>
+      </div>
+      <div id="modal-body" class="modal-body"></div>
+      <div id="modal-footer" class="modal-footer"></div>
+    </div>
+  </div>
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
